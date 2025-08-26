@@ -1,0 +1,381 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_rename": 1,
+ "autoname": "field:project_name",
+ "creation": "2025-07-30 14:14:43.995200",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "start_date",
+  "demo_consultant",
+  "project_name",
+  "why_hold",
+  "column_break_svoc",
+  "expected_end",
+  "project_status",
+  "date_of_sign_off",
+  "feedback_of_project",
+  "column_break_zemc",
+  "project_manager",
+  "project_manger_name",
+  "first_implementor",
+  "first_impl",
+  "column_break_qiyw",
+  "second_implementor",
+  "second_impl",
+  "third_implementor",
+  "third_impl",
+  "section_break_ibqr",
+  "description",
+  "column_break_saor",
+  "notes",
+  "attachment",
+  "section_break_dgft",
+  "srs",
+  "column_break_paov",
+  "brd",
+  "section_break_wqez",
+  "stackholder_reg",
+  "column_break_nxhp",
+  "project_milestone",
+  "section_break_wixo",
+  "uat",
+  "other_info_tab",
+  "classification_section",
+  "type_of_project",
+  "customer",
+  "column_break_dbaj",
+  "web_link",
+  "meeting_days_section",
+  "online_meets",
+  "column_break_lofc",
+  "offline_meets",
+  "tasks_tab",
+  "activities_section",
+  "main__activity_column",
+  "open_activities_html",
+  "section_break_unhp",
+  "all_activity_column",
+  "all_activities_html"
+ ],
+ "fields": [
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "column_break_svoc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer ",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "expected_end",
+   "fieldtype": "Date",
+   "label": "Expected End"
+  },
+  {
+   "fieldname": "column_break_zemc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project_manager",
+   "fieldtype": "Link",
+   "label": "Project Manager",
+   "options": "Employee"
+  },
+  {
+   "depends_on": "eval:doc.project_status=='Completed'",
+   "fieldname": "date_of_sign_off",
+   "fieldtype": "Date",
+   "label": "Date Of Sign OFF",
+   "mandatory_depends_on": "eval:doc.project_status=='Completed'"
+  },
+  {
+   "fieldname": "section_break_ibqr",
+   "fieldtype": "Section Break",
+   "label": "Details/Notes"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description",
+   "max_height": "150px",
+   "width": "100px"
+  },
+  {
+   "fieldname": "column_break_saor",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "column_break_qiyw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_implementor",
+   "fieldtype": "Link",
+   "label": "First Implementor",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "second_implementor",
+   "fieldtype": "Link",
+   "label": "Second Implementor",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "third_implementor",
+   "fieldtype": "Link",
+   "label": "Third Implementor",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "section_break_dgft",
+   "fieldtype": "Section Break",
+   "label": "Software Specialty"
+  },
+  {
+   "fieldname": "srs",
+   "fieldtype": "Table",
+   "label": "SRS",
+   "options": "SRS Tab",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_paov",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "brd",
+   "fieldtype": "Table",
+   "label": "BRD",
+   "options": "BRD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_wqez",
+   "fieldtype": "Section Break",
+   "label": "Stack holder"
+  },
+  {
+   "fieldname": "stackholder_reg",
+   "fieldtype": "Table",
+   "label": "Stackholder Reg",
+   "options": "Stakeholder Register",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nxhp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project_milestone",
+   "fieldtype": "Table",
+   "label": "Project Milestone",
+   "options": "Project Milestone",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_wixo",
+   "fieldtype": "Section Break",
+   "label": "User Test Acciptance"
+  },
+  {
+   "fieldname": "uat",
+   "fieldtype": "Table",
+   "label": "UAT",
+   "options": "UAT Table",
+   "read_only": 1
+  },
+  {
+   "fieldname": "project_status",
+   "fieldtype": "Select",
+   "label": "Project Status",
+   "options": "\nDraft\nIn Analysis\nIn Progress\nOn Hold\nCompleted"
+  },
+  {
+   "fetch_from": "project_manager.employee_name",
+   "fieldname": "project_manger_name",
+   "fieldtype": "Data",
+   "label": "Project Manger Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "first_implementor.employee_name",
+   "fieldname": "first_impl",
+   "fieldtype": "Data",
+   "label": "First Impl",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "second_implementor.employee_name",
+   "fieldname": "second_impl",
+   "fieldtype": "Data",
+   "label": "Second Impl"
+  },
+  {
+   "fetch_from": "third_implementor.employee_name",
+   "fieldname": "third_impl",
+   "fieldtype": "Data",
+   "label": "Third Impl",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.project_status==\"On Hold\"",
+   "fieldname": "why_hold",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Why Hold",
+   "mandatory_depends_on": "eval:doc.project_status==\"On Hold\""
+  },
+  {
+   "depends_on": "eval:doc.project_status==\"Completed\"",
+   "fieldname": "feedback_of_project",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "FeedBack OF Project",
+   "mandatory_depends_on": "eval:doc.project_status==\"Completed\""
+  },
+  {
+   "fieldname": "demo_consultant",
+   "fieldtype": "Link",
+   "label": "Demo Consultant",
+   "options": "Consultant Demo"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "online_meets",
+   "fieldtype": "Data",
+   "label": "Online Meets",
+   "read_only": 1
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "offline_meets",
+   "fieldtype": "Data",
+   "label": "Offline Meets",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tasks_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tasks"
+  },
+  {
+   "fieldname": "open_activities_html",
+   "fieldtype": "HTML",
+   "label": "Activities"
+  },
+  {
+   "fieldname": "activities_section",
+   "fieldtype": "Section Break",
+   "label": "Activities"
+  },
+  {
+   "fieldname": "main__activity_column",
+   "fieldtype": "Column Break",
+   "label": "Main  Activity"
+  },
+  {
+   "fieldname": "section_break_unhp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "all_activity_column",
+   "fieldtype": "Column Break",
+   "label": "All Activity"
+  },
+  {
+   "fieldname": "all_activities_html",
+   "fieldtype": "HTML",
+   "label": "All Activities HTML"
+  },
+  {
+   "fieldname": "web_link",
+   "fieldtype": "Data",
+   "label": "Web LInk"
+  },
+  {
+   "fieldname": "other_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Other Info"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "type_of_project",
+   "fieldtype": "Select",
+   "label": "Type Of Project",
+   "options": "\nEgypt\nSaudi",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_dbaj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "meeting_days_section",
+   "fieldtype": "Section Break",
+   "label": "Meeting Days"
+  },
+  {
+   "fieldname": "column_break_lofc",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-24 14:07:59.429064",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Project Profile",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

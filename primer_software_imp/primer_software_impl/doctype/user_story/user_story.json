@@ -1,0 +1,180 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "USRST.-.proj_profile.-.YY.-.######",
+ "creation": "2025-07-29 15:33:33.915438",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "proj_profile",
+  "as_a",
+  "for_who",
+  "priority",
+  "related_requirement",
+  "ustory_status",
+  "column_break_ssnx",
+  "type_of_request",
+  "i_want_to",
+  "so_that",
+  "amended_from",
+  "naming_series",
+  "column_break_mgny",
+  "srs",
+  "project_manager",
+  "project_name",
+  "project_started_in",
+  "section_break_htvf",
+  "how_will_do_it"
+ ],
+ "fields": [
+  {
+   "fieldname": "as_a",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "As a",
+   "reqd": 1
+  },
+  {
+   "fieldname": "i_want_to",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "I want to",
+   "reqd": 1
+  },
+  {
+   "fieldname": "so_that",
+   "fieldtype": "Small Text",
+   "label": "So that Will Do"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "High\nMedium\nLow"
+  },
+  {
+   "fieldname": "related_requirement",
+   "fieldtype": "Link",
+   "label": "Related Requirement",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_ssnx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "User Story",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "description": "Name OF User",
+   "fieldname": "for_who",
+   "fieldtype": "Link",
+   "label": "For Who ",
+   "options": "Stakeholder user Name"
+  },
+  {
+   "fieldname": "column_break_mgny",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Software Requirement special OF This Story",
+   "fetch_if_empty": 1,
+   "fieldname": "srs",
+   "fieldtype": "Link",
+   "label": "SRS",
+   "options": "Software Requirement special"
+  },
+  {
+   "fetch_from": "proj_profile.project_manger_name",
+   "fieldname": "project_manager",
+   "fieldtype": "Data",
+   "label": "Project Manager",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "proj_profile.project_name",
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "proj_profile.start_date",
+   "fieldname": "project_started_in",
+   "fieldtype": "Data",
+   "label": "Project Started In",
+   "read_only": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "ustory_status",
+   "fieldtype": "Select",
+   "label": "UStory Status",
+   "options": "Draft\nUnder Review\nIn Progress\nImplemented\nRejected"
+  },
+  {
+   "fieldname": "type_of_request",
+   "fieldtype": "Select",
+   "label": "Type Of Request",
+   "options": "\nFunctionality\nNon Functionality"
+  },
+  {
+   "fieldname": "section_break_htvf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "description": "For Project Manger Or Implmentor",
+   "fieldname": "how_will_do_it",
+   "fieldtype": "Text Editor",
+   "label": "How Will Do It"
+  },
+  {
+   "fieldname": "proj_profile",
+   "fieldtype": "Link",
+   "label": "Proj Profile",
+   "options": "Project Profile"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Seris",
+   "options": "USR-STRY-.MM.-###"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-24 13:21:05.036953",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "User Story",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,155 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-08-07 15:49:31.163262",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "busniess_field",
+  "other_business_field",
+  "demo_details",
+  "seller_comment",
+  "column_break_bxpb",
+  "naming_series",
+  "rounds",
+  "status",
+  "doc_owner",
+  "section_break_uaxj",
+  "counsltant_details",
+  "section_break_ysdw",
+  "description",
+  "section_break_db1h",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_db1h",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Consultant Demo",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "busniess_field",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Busniess Field ",
+   "options": "\nAutomotive\nConstruction\nConsulting\nConsumer Goods\nEducation\nEngineering\nEntertainment & Media\nEnvironmental Services\nFinancial Services\nFood & Beverage\nHealthcare\nHospitality & Tourism\nInformation Technology\nLogistics & Transportation\nManufacturing\nMarketing & Advertising\nMining & Metals\nNon-Profit\nPharmaceuticals\nReal Estate\nRetail\nSoftware & SaaS\nOthers",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_bxpb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.busniess_field==\"Others\"",
+   "fieldname": "other_business_field",
+   "fieldtype": "Data",
+   "label": "Other Business Field"
+  },
+  {
+   "fieldname": "rounds",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Rounds",
+   "options": "\nFirst Demo\nSecond Demo\nThird Demo\nFourth Demo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "\nUnderView\nWith Seller\nNeed Requests",
+   "reqd": 1
+  },
+  {
+   "default": "__user",
+   "fieldname": "doc_owner",
+   "fieldtype": "Link",
+   "label": "Doc Owner",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "description": "Seller Details About Customer",
+   "fieldname": "demo_details",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Demo Details",
+   "options": "Demos Details",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "demo_details.what_is_customer_working_",
+   "fieldname": "seller_comment",
+   "fieldtype": "Small Text",
+   "label": "Seller Comment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_uaxj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Please Add Modules And The Problem If Need Customs",
+   "fieldname": "counsltant_details",
+   "fieldtype": "Table",
+   "label": "Counsltant Details",
+   "options": "Demo Table"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "series",
+   "options": "CD-.MM.YYYY.-"
+  },
+  {
+   "fieldname": "section_break_ysdw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-07 17:04:57.951106",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Consultant Demo",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Agenda.-.project_imple.-.MM.-.DD.-.######",
+ "creation": "2025-08-21 16:12:39.019211",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "posting_date",
+  "subject",
+  "meeting_date",
+  "meet_status",
+  "column_break_hakw",
+  "project_imple",
+  "organizer",
+  "expect_end",
+  "type_of_meet",
+  "section_break_csrm",
+  "agenda_items",
+  "column_break_mext",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "label": "Subject"
+  },
+  {
+   "fieldname": "column_break_hakw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project_imple",
+   "fieldtype": "Link",
+   "label": "Project Imple",
+   "options": "Project Profile"
+  },
+  {
+   "fieldname": "meeting_date",
+   "fieldtype": "Datetime",
+   "label": "Start Meeting Date"
+  },
+  {
+   "fieldname": "organizer",
+   "fieldtype": "Link",
+   "label": "Organizer",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "meet_status",
+   "fieldtype": "Select",
+   "label": "Meet Status",
+   "options": "Planned\nDone\nCancelled"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "options": "today",
+   "read_only": 1
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "section_break_csrm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "agenda_items",
+   "fieldtype": "Table MultiSelect",
+   "label": "Agenda Items",
+   "options": "Agenda Table"
+  },
+  {
+   "fieldname": "type_of_meet",
+   "fieldtype": "Select",
+   "label": "Type Of Meet",
+   "options": "Online\nOffline"
+  },
+  {
+   "fieldname": "column_break_mext",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expect_end",
+   "fieldtype": "Datetime",
+   "label": "Expect End"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_calendar_and_gantt": 1,
+ "links": [],
+ "modified": "2025-08-21 16:43:35.489002",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Agenda - MeetsMang",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-29 15:33:48.332691",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "test_by",
+  "test_date",
+  "user_story",
+  "column_break_jpnl",
+  "status",
+  "uat_to_date",
+  "section_break_hmqc",
+  "comment_of_modif",
+  "column_break_scjv",
+  "actual_result",
+  "column_break_wcsx",
+  "comment"
+ ],
+ "fields": [
+  {
+   "fieldname": "test_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "USER Test"
+  },
+  {
+   "fieldname": "column_break_jpnl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "\nPass\nFail\nPending"
+  },
+  {
+   "fieldname": "test_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "UAT From Date"
+  },
+  {
+   "fieldname": "section_break_hmqc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_scjv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_result",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Actual Result"
+  },
+  {
+   "description": "IF User Have Story Of Custom",
+   "fieldname": "user_story",
+   "fieldtype": "Link",
+   "label": "User Story",
+   "options": "User Story"
+  },
+  {
+   "fieldname": "uat_to_date",
+   "fieldtype": "Date",
+   "label": "UAT To Date"
+  },
+  {
+   "fieldname": "column_break_wcsx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comment",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "comment"
+  },
+  {
+   "fieldname": "comment_of_modif",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Comment of Modif"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-21 14:12:33.974461",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "UAT Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

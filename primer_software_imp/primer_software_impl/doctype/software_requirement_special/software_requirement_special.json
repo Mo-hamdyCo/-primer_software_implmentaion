@@ -1,0 +1,159 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "SRS.-.project_profile.-.YY.-.######",
+ "creation": "2025-07-31 14:06:17.341818",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "main_section",
+  "main_srs_column",
+  "business_requirement_doc",
+  "vesrion",
+  "prepared_by",
+  "reviewed_by",
+  "column_break_mdrm",
+  "project_profile",
+  "project_manager",
+  "project_name",
+  "project_started_in",
+  "submission_by",
+  "section_break_ussl",
+  "srs_table",
+  "section_break_ugc3",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ugc3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Software Requirement special",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "business_requirement_doc",
+   "fieldtype": "Link",
+   "label": "Business Requirement Doc ",
+   "link_filters": "[[\"BRD Document\",\"docstatus\",\"=\",\"1\"]]",
+   "options": "BRD Document"
+  },
+  {
+   "default": "__user",
+   "fieldname": "prepared_by",
+   "fieldtype": "Link",
+   "label": "Prepared By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mdrm",
+   "fieldtype": "Column Break",
+   "label": "Project Info"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "label": "Reviewed By",
+   "options": "User"
+  },
+  {
+   "default": "V.1.0",
+   "fieldname": "vesrion",
+   "fieldtype": "Data",
+   "label": "Vesrion"
+  },
+  {
+   "fetch_from": "business_requirement_doc.project_manger",
+   "fieldname": "project_manager",
+   "fieldtype": "Data",
+   "label": "Project Manager",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "business_requirement_doc.project_impl",
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "business_requirement_doc.project_started_in",
+   "fieldname": "project_started_in",
+   "fieldtype": "Data",
+   "label": "Project Started In",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "business_requirement_doc.reviwed_by",
+   "fieldname": "submission_by",
+   "fieldtype": "Data",
+   "label": "Submission By",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_ussl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "srs_table",
+   "fieldtype": "Table",
+   "label": "SRS Table",
+   "options": "SRS Tab"
+  },
+  {
+   "fieldname": "main_srs_column",
+   "fieldtype": "Column Break",
+   "label": "Main SRS"
+  },
+  {
+   "fieldname": "main_section",
+   "fieldtype": "Section Break",
+   "label": "Main"
+  },
+  {
+   "fetch_from": "business_requirement_doc.project_impl",
+   "fieldname": "project_profile",
+   "fieldtype": "Data",
+   "label": "Project Profile",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-21 13:16:52.951494",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Software Requirement special",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

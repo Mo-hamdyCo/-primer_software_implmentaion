@@ -1,0 +1,179 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "BRD.-.project_impl.-.YY.-.######",
+ "creation": "2025-07-30 14:15:04.398569",
+ "description": "This Page Firstly Documentation  For Record Main Objective And Uses Case \n\nSoftware Requirement Specially Will Create After This Doc To Know Details Of This Software",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "project_impl",
+  "submission_date",
+  "reviwed_by",
+  "naming_series",
+  "column_break_xdcp",
+  "brd_status",
+  "customer_name",
+  "project_manger",
+  "project_started_in",
+  "section_break_cfzo",
+  "brd_table",
+  "section_break_omfy",
+  "stakeholder",
+  "table_eyeb",
+  "section_break_gdaz",
+  "description",
+  "section_break_pwu5",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_pwu5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "BRD Document",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_xdcp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Today",
+   "fieldname": "submission_date",
+   "fieldtype": "Date",
+   "label": "Submission date"
+  },
+  {
+   "fieldname": "section_break_cfzo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_gdaz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "This Page Firstly Documentation  For Record Main Objective And Uses Case \n\nSoftware Requirement Specially Will Create After This Doc To Know Details Of This Software",
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "description"
+  },
+  {
+   "fieldname": "project_impl",
+   "fieldtype": "Link",
+   "label": "Project Impl",
+   "options": "Project Profile",
+   "set_only_once": 1
+  },
+  {
+   "fetch_from": "project_impl.customer",
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "project_impl.project_manager",
+   "fieldname": "project_manger",
+   "fieldtype": "Data",
+   "label": "Project Manger",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.brd_status==\"Confirm\"",
+   "fieldname": "reviwed_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Reviwed By",
+   "mandatory_depends_on": "eval:doc.brd_status==\"Confirm\"",
+   "options": "User"
+  },
+  {
+   "fetch_from": "project_impl.start_date",
+   "fieldname": "project_started_in",
+   "fieldtype": "Date",
+   "label": "Project Started IN",
+   "read_only": 1
+  },
+  {
+   "description": "Objective, \nOf What Will Software Doing",
+   "fieldname": "brd_table",
+   "fieldtype": "Table",
+   "label": "BRD Table",
+   "options": "BRD"
+  },
+  {
+   "default": "Under Reviewed",
+   "fieldname": "brd_status",
+   "fieldtype": "Select",
+   "label": "BRD Status",
+   "options": "\nUnder Reviewed\nNeed Other Analysis\nConfirm"
+  },
+  {
+   "fieldname": "section_break_omfy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "description": "IF Project Have Any Emergancy Turns\nex: Will Stopped Until Fix Internal Issue",
+   "fieldname": "table_eyeb",
+   "fieldtype": "Table",
+   "label": "MileStone Turns",
+   "options": "Project Milestone"
+  },
+  {
+   "description": "Who Is Have Accses To Change Business Cycle Or Customs ( From Owner )",
+   "fieldname": "stakeholder",
+   "fieldtype": "Table",
+   "label": "StakeHolder",
+   "options": "Stakeholder Register"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-21 10:49:38.045175",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "BRD Document",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

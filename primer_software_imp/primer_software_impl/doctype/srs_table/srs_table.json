@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-14 14:27:01.628874",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "feature_name",
+  "feature_on",
+  "column_break_ejqv",
+  "complexity",
+  "section_break_qxmb",
+  "inputs",
+  "column_break_nxes",
+  "outputs",
+  "section_break_mwee",
+  "description"
+ ],
+ "fields": [
+  {
+   "description": "ex : Login API",
+   "fieldname": "feature_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Feature Name"
+  },
+  {
+   "fieldname": "feature_on",
+   "fieldtype": "Link",
+   "label": "Feature ON",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_ejqv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complexity",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Complexity",
+   "options": "\nLow\nMedium\nHigh"
+  },
+  {
+   "fieldname": "section_break_qxmb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "inputs",
+   "fieldtype": "Small Text",
+   "label": "Inputs"
+  },
+  {
+   "fieldname": "column_break_nxes",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outputs",
+   "fieldtype": "Small Text",
+   "label": "Outputs"
+  },
+  {
+   "fieldname": "section_break_mwee",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-14 14:27:01.628874",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "SRS Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

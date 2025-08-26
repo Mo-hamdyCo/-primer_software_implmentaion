@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-29 15:34:25.823830",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "stakeholder_name",
+  "role",
+  "email",
+  "phone",
+  "title_of_deparment",
+  "involvement_level",
+  "internal"
+ ],
+ "fields": [
+  {
+   "fieldname": "stakeholder_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Stakeholder Name",
+   "options": "Stakeholder user Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "role",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Role",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Phone"
+  },
+  {
+   "depends_on": "eval:doc.title_of_deparment==\"Stakeholder\"",
+   "fieldname": "involvement_level",
+   "fieldtype": "Select",
+   "label": "Involvement Level",
+   "options": "High\nMedium\nLow",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "internal",
+   "fieldtype": "Check",
+   "label": "Internal Stakeholder"
+  },
+  {
+   "fieldname": "title_of_deparment",
+   "fieldtype": "Select",
+   "label": "Title Of Deparment",
+   "options": "\nUser\nManagerial\nTeam Leader\nSuperVisor\nStakeholder\nOwner\nOther",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-07 16:46:03.492659",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Stakeholder Register",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

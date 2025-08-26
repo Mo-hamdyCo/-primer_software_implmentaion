@@ -1,0 +1,151 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-07 15:29:05.727915",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_name",
+  "location_of_demo",
+  "sales_of_demo",
+  "what_is_customer_working_",
+  "column_break_gclx",
+  "date_of_demo",
+  "time",
+  "pre_sales_of_demo",
+  "status",
+  "came_from",
+  "why_cancelled",
+  "section_break_abbh",
+  "what_is_need",
+  "section_break_sqiv",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_sqiv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Demos Details",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "Customer Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_gclx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_of_demo",
+   "fieldtype": "Date",
+   "label": "Date OF Demo"
+  },
+  {
+   "fieldname": "location_of_demo",
+   "fieldtype": "Data",
+   "label": "Location Of Demo"
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "label": "Time",
+   "options": "AM\nPM"
+  },
+  {
+   "default": "__user",
+   "fieldname": "sales_of_demo",
+   "fieldtype": "Link",
+   "label": "Sales OF Demo",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "description": "First Comment From Sales",
+   "fieldname": "what_is_customer_working_",
+   "fieldtype": "Small Text",
+   "label": "What IS Customer Working ?",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "pre_sales_of_demo",
+   "fieldtype": "Link",
+   "label": "Pre Sales Of Demo",
+   "options": "Employee"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Waiting For Cosnaltant",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nWaiting For Cosnaltant\nScheduled\nIn Progress\nUnder Negotiation\nDone\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "came_from",
+   "fieldtype": "Link",
+   "label": "Came From",
+   "options": "Campaign"
+  },
+  {
+   "fieldname": "section_break_abbh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "what_is_need",
+   "fieldtype": "Table",
+   "label": "What IS Need",
+   "options": "Demo Table",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "eval:doc.status==\"Cancelled\"",
+   "fieldname": "why_cancelled",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Why Cancelled",
+   "mandatory_depends_on": "eval:doc.status==\"Cancelled\""
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-13 15:46:24.852639",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Demos Details",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

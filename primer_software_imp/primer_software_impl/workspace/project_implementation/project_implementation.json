@@ -1,0 +1,252 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"fXN5qMgAQ0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Project Implementation</span>\",\"col\":12}},{\"id\":\"8T8Hrm1Oqz\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"In Analysis\",\"col\":4}},{\"id\":\"j9aW0vCRKq\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"In Hold\",\"col\":4}},{\"id\":\"ntZYF3-76b\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Under Progress (Implement)\",\"col\":4}},{\"id\":\"2LnQliGGOP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Project Profile\",\"col\":4}},{\"id\":\"YwQFbr5sXQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Busniess Digram\",\"col\":4}},{\"id\":\"0GaW_hMCrp\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Agenda Calendar\",\"col\":4}},{\"id\":\"qC0LAEM5e7\",\"type\":\"card\",\"data\":{\"card_name\":\"Selling\",\"col\":3}},{\"id\":\"_tNzx6lou7\",\"type\":\"card\",\"data\":{\"card_name\":\"Project Steps\",\"col\":3}},{\"id\":\"-qxNWKhMU0\",\"type\":\"card\",\"data\":{\"card_name\":\"Agenda Meeting\",\"col\":3}},{\"id\":\"fzBz-6KQh9\",\"type\":\"card\",\"data\":{\"card_name\":\"Over View\",\"col\":3}},{\"id\":\"EPmhVug9wq\",\"type\":\"card\",\"data\":{\"card_name\":\"Kpi Performance\",\"col\":3}}]",
+ "creation": "2025-07-29 15:22:23.141251",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "branch",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Project Implementation",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Over View",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "UAT Document",
+   "link_count": 0,
+   "link_to": "UAT Document",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project Profile",
+   "link_count": 0,
+   "link_to": "Project Profile",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Selling",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Demos",
+   "link_count": 0,
+   "link_to": "Demos Details",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consultant Demo",
+   "link_count": 0,
+   "link_to": "Consultant Demo",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project Steps",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Business Requirement Doc",
+   "link_count": 0,
+   "link_to": "BRD Document",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Software Requirement Special",
+   "link_count": 0,
+   "link_to": "Software Requirement special",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "User Story",
+   "link_count": 0,
+   "link_to": "User Story",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Busniess Process Digram",
+   "link_count": 0,
+   "link_to": "Busniess Process Digram",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Agenda Meeting",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Agenda Schadule",
+   "link_count": 0,
+   "link_to": "Agenda - MeetsMang",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Tasks To Do",
+   "link_count": 0,
+   "link_to": "ToDo",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Kpi Performance",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Working Point ",
+   "link_count": 0,
+   "link_to": "Energy Point Rule",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Log Of Points",
+   "link_count": 0,
+   "link_to": "Energy Point Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employee",
+   "link_count": 0,
+   "link_to": "Employee",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Report Of KPI",
+   "link_count": 0,
+   "link_to": "Test",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee",
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-08-26 13:24:22.826260",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "Project Implementation",
+ "number_cards": [
+  {
+   "label": "In Analysis",
+   "number_card_name": "Project Status ( In Analysis )"
+  },
+  {
+   "label": "In Hold",
+   "number_card_name": "Project Status ( In Hold)"
+  },
+  {
+   "label": "Under Progress (Implement)",
+   "number_card_name": "Project Status ( In Progress)"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 7.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Busniess Digram",
+   "link_to": "business-process-map",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Project Profile",
+   "link_to": "Project Profile",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Agenda Calendar",
+   "type": "URL",
+   "url": "http://127.0.0.1:8001/app/agenda---meetsmang/view/calendar/Agenda%20Calendar"
+  }
+ ],
+ "title": "Project Implementation"
+}

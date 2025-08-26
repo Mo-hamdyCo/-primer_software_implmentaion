@@ -20,13 +20,28 @@ app_license = "mit"
 # 		"has_permission": "primer_software_imp.api.permission.has_app_permission"
 # 	}
 # ]
+fixtures = [
+    {
+        "dt": "Custom Field",
+        "filters": [
+            ["dt", "=", "Employee"]
+        ]
+    },
+    {
+        "dt": "Property Setter",
+        "filters": [
+            ["doc_type", "=", "Employee"]
+        ]
+    }
+]
+
 
 # Includes in <head>
 # ------------------
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/primer_software_imp/css/primer_software_imp.css"
-# app_include_js = "/assets/primer_software_imp/js/primer_software_imp.js"
+app_include_js = "/assets/primer_software_imp/js/business_process_map.bundle.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/primer_software_imp/css/primer_software_imp.css"
@@ -41,6 +56,8 @@ app_license = "mit"
 
 # include js in page
 # page_js = {"page" : "public/js/file.js"}
+page_js = {"business-process-map": "public/js/business_process_map/index.js"}
+
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
@@ -137,13 +154,16 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+#doc_events = {
+   # "Agenda - MeetsMang": {
+    #    "after_insert": "primer_software_imp.primer_software_impl.doctype.agenda___meetsmang.agenda___meetsmang.update_parent_project",
+     #   "on_update": "primer_software_imp.primer_software_impl.doctype.agenda___meetsmang.agenda___meetsmang.update_parent_project",
+      #  "on_trash": "primer_software_imp.primer_software_impl.doctype.agenda___meetsmang.agenda___meetsmang.update_parent_project",
+    #}
+#}
+
+
+
 
 # Scheduled Tasks
 # ---------------
@@ -241,4 +261,3 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-

@@ -1,0 +1,93 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-14 14:30:20.765288",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "feature_name",
+  "system_inputs",
+  "column_break_lsma",
+  "complexity",
+  "system_outputs",
+  "column_break_bmyr",
+  "feature_on",
+  "doctypes",
+  "info_newdoctype"
+ ],
+ "fields": [
+  {
+   "fieldname": "feature_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Feature Name"
+  },
+  {
+   "fieldname": "column_break_lsma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bmyr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complexity",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Complexity",
+   "options": "\nLow\nMedium\nHigh"
+  },
+  {
+   "fieldname": "feature_on",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Feature ON",
+   "options": "\nDocType\nNew Doctype"
+  },
+  {
+   "depends_on": "eval:doc.feature_on==\"DocType\"",
+   "fieldname": "doctypes",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Doctypes",
+   "mandatory_depends_on": "eval:doc.feature_on==\"DocType\"",
+   "options": "DocType"
+  },
+  {
+   "depends_on": "eval:doc.feature_on==\"New Doctype\"",
+   "fieldname": "info_newdoctype",
+   "fieldtype": "Small Text",
+   "label": "Info NewDoctype",
+   "mandatory_depends_on": "eval:doc.feature_on==\"New Doctype\""
+  },
+  {
+   "fieldname": "system_inputs",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "System Inputs",
+   "reqd": 1
+  },
+  {
+   "fieldname": "system_outputs",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "System Outputs",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-14 14:37:34.625812",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "SRS Tab",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

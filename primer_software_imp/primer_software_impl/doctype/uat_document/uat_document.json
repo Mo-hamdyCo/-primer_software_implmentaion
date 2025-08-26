@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "UAT.-.project_impl.-.YY.-.######",
+ "creation": "2025-07-30 15:44:23.803942",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "project_impl",
+  "column_break_owxv",
+  "prepared_by",
+  "section_break_xcmz",
+  "uat_details",
+  "section_break_y1ey",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_y1ey",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "UAT Document",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "project_impl",
+   "fieldtype": "Link",
+   "label": "Project Impl",
+   "options": "Project Profile"
+  },
+  {
+   "fieldname": "column_break_owxv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "__user",
+   "fieldname": "prepared_by",
+   "fieldtype": "Link",
+   "label": "Prepared By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_xcmz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "uat_details",
+   "fieldtype": "Table",
+   "label": "UAT Details",
+   "options": "UAT Table"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-21 13:44:50.904028",
+ "modified_by": "Administrator",
+ "module": "Primer Software Impl",
+ "name": "UAT Document",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
