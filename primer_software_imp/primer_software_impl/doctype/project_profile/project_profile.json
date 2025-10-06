@@ -47,10 +47,15 @@
   "customer",
   "column_break_dbaj",
   "web_link",
+  "server_provider",
+  "column_break_yddu",
+  "end_of_support",
   "meeting_days_section",
   "online_meets",
   "column_break_lofc",
   "offline_meets",
+  "column_break_erfy",
+  "total_dev_hours",
   "tasks_tab",
   "activities_section",
   "main__activity_column",
@@ -346,12 +351,39 @@
   {
    "fieldname": "column_break_lofc",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "server_provider",
+   "fieldtype": "Select",
+   "label": "Server Provider",
+   "options": "\nFrappe\nContabo\nGo Daddy\nHostingar\nEgyption\nInterinal"
+  },
+  {
+   "fieldname": "column_break_yddu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "end_of_support",
+   "fieldtype": "Date",
+   "label": "End OF Support",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_erfy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "total_dev_hours",
+   "fieldtype": "Int",
+   "label": "Total Dev Days",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-24 14:07:59.429064",
+ "modified": "2025-10-06 12:19:24.806948",
  "modified_by": "Administrator",
  "module": "Primer Software Impl",
  "name": "Project Profile",

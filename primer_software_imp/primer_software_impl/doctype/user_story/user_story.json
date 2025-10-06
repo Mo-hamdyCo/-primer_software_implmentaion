@@ -25,7 +25,11 @@
   "project_name",
   "project_started_in",
   "section_break_htvf",
-  "how_will_do_it"
+  "how_will_do_it",
+  "activity",
+  "activities_html",
+  "section_break_gvbs",
+  "all_activities_html"
  ],
  "fields": [
   {
@@ -148,12 +152,31 @@
    "fieldtype": "Select",
    "label": "Seris",
    "options": "USR-STRY-.MM.-###"
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Tab Break",
+   "label": "Activity"
+  },
+  {
+   "fieldname": "section_break_gvbs",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "activities_html",
+   "fieldtype": "HTML",
+   "label": "Activities"
+  },
+  {
+   "fieldname": "all_activities_html",
+   "fieldtype": "HTML",
+   "label": "All Activties"
   }
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-24 13:21:05.036953",
+ "modified": "2025-08-27 14:15:28.557399",
  "modified_by": "Administrator",
  "module": "Primer Software Impl",
  "name": "User Story",
